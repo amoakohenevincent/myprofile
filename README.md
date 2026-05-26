@@ -18,7 +18,8 @@ I enjoy working with data, designing databases, and developing web applications 
 
 ---
 
-## Tech Stack (Learning & Practicing)
+## Tech Stack
+<img src="https://skillicons.dev/icons?i=python,js,php,nodejs,react,mysql" />
 
 **Data & Analytics**
 - SQL
